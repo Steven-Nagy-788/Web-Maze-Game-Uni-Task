@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>maze game</title>
+</head>
+<body>
+    <style>
+        
+    </style>
+    <h1>The Maze Game</h1>
+    <p>Navigate through the maze to find the exit.</p>
+    <section id="0" style="display: flex;">
+        <h3>You stand at the entrance of a dark maze.</h3>
+        <img src="./assests/maze.jpg" alt="entrance of a dark maze" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#2"><button onclick="goTo('0','2')">go left</button></a>
+            <a href="#1"><button onclick="goTo('0','1')">go right</button></a>
+        </div>
+    </section>
+    <section id="1">
+        <h3>Dead end!</h3>
+        <img src="./assests/fall.jpg" alt="dead end" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#0"><button onclick="goTo('1','0')">restart</button></a>
+        </div>
+    </section>
+    <section id="2">
+        <h3>The tunnel splits into two paths again.</h3>
+        <img src="./assests/tunnel.jpg" alt="tunnel with two paths" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#4"><button onclick="goTo('2','4')">Take the narrow passage</button></a>
+            <a href="#3"><button onclick="goTo('2','3')">Take the wide passage</button></a>
+        </div>
+    </section>
+    <section id="3">
+        <h3>The wide passage collapses! You are trapped.</h3>
+        <img src="./assests/dark.jpg" alt="collapsed passage" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#0"><button onclick="goTo('3','0')">Restart</button></a>
+        </div>
+    </section>
+    <section id="4">
+        <h3>You find a staircase going down and a ladder going up.</h3>
+        <img src="./assests/ladder.jpg" alt="staircase and ladder" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#5"><button onclick="goTo('4','5')">Climb the ladder</button></a>
+            <a href="#8"><button onclick="goTo('4','8')">Descend the stairs</button></a>
+        </div>
+    </section>
+    <section id="5">
+        <h3>You reach a door with two keys: silver and gold.</h3>
+        <img src="./assests/key.jpg" alt="a door" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#6"><button onclick="goTo('5','6')">Use the gold key</button></a>
+            <a href="#5"><button onclick="goTo('5','7')">Use the silver key</button></a>
+        </div>
+    </section>
+    <section id="6">
+        <h3>The silver key triggers poison darts! Game Over.</h3>
+        <img src="./assests/darts.jpg" alt="room with blood" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#0"><button onclick="goTo('6','0')">Restart</button></a>
+        </div>
+    </section>
+    <section id="7">
+        <h3>YOU ESCAPED THE MAZE! Surprise: You found the hidden treasure</h3>
+        <img src="./assests/treasure.jpg" alt="treasure" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#0"><button onclick="goTo('7','0')">Play Again</button></a>
+        </div>
+    </section>
+    <section id="8">
+        <h3>The ladder leads to a locked gate. No escape.</h3>
+        <img src="./assests/gate.jpg" alt="locked gate" width="300" >
+        <br>
+        <div class="button-container">
+            <a href="#0"><button onclick="goTo('8','0')">Restart</button></a>
+        </div>
+    </section>
+    <script>
+        function goTo(from, to) {
+            document.getElementById(from).style.display = "none";
+            document.getElementById(to).style.display = "flex";
+        }
+    </script>
+</body>
+</html>

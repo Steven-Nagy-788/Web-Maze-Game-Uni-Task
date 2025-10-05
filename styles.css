@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    background-color: hsl(0, 0%, 0%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: hsl(19, 83%, 53%);
+    text-align: center;
+}
+p {
+    color: hsl(60, 83%, 53%);
+    text-align: center;
+}
+section {
+    display: none;
+    border: 2px solid hsl(19, 83%, 53%);
+    border-radius: 20px;;
+    flex-direction: column;
+    align-items: center;
+    padding: 1%;
+    color: hsl(0, 0%, 80%);
+}
+section .button-container button{
+    background-color: hsl(19, 83%, 53%);
+    color: hsl(0, 0%, 100%);
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+section .button-container button:hover {
+    background-color: hsl(19, 83%, 43%);
+}
+
